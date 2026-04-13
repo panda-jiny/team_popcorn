@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        height: 3000px;
+      }
+      .showbox {
+        width: 400px;
+        height: 200px;
+        position: absolute;
+        left: 50%;
+        top: 400px;
+        background-color: blueviolet;
+        opacity: 0.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="showbox"></div>
+  </body>
+  <script>
+    // $(window).on("scroll", function () {
+    //   let pos = $(this).scrollTop();
+    //   if (pos >= 300) {
+    //     console.log("move");
+    //     $("body").css({ "background-color": "#ccc" });
+    //     $(".showbox").animate({ top: "380px", opacity: "1" });
+    //   }
+    // });
+    $(window).on("scroll", function () {
+      let pos = $(this).scrollTop();
+      if (pos >= 300) {
+        $(".showbox").stop().animate({ left: "10%", opacity: "1" });
+      }
+    });
+  </script>
+</html>
